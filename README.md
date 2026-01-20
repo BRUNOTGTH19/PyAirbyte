@@ -89,3 +89,13 @@ Yes, PyAirbyte can use any local install that has a CLI - and will automatically
 ## Changelog and Release Notes
 
 For a version history and list of all changes, please see our [GitHub Releases](https://github.com/airbytehq/PyAirbyte/releases) page.
+
+## Installation and Running Tests
+
+This project requires **Python 3.10**.
+
+### 1. Install dependencies
+We recommend using [Poetry](https://python-poetry.org/) to manage dependencies:
+
+```bash
+poetry install
